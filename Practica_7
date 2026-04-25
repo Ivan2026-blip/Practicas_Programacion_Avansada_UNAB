@@ -1,0 +1,4 @@
+def calculo_rebaja (precio_viejo, precio_nuevo):
+    return (precio_viejo - precio_nuevo) / precio_viejo * 100
+
+print(str(calculo_rebaja(250, 120)) + "$")

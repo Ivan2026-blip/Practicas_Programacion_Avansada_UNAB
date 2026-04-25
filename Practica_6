@@ -1,0 +1,4 @@
+def Multi_Cuenta (num):
+    for i in range (1, 11):
+        print (num, "x", i, "=", num * i)
+Multi_Cuenta(2)

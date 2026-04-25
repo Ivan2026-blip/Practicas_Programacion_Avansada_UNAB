@@ -1,0 +1,5 @@
+def retorno_mensaje ():
+    mensaje = "Estudiando en la UNAB"
+    return mensaje
+resultado = retorno_mensaje ()
+print(resultado)
